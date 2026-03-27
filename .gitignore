@@ -1,0 +1,7 @@
+__pycache__
+.venv
+/data/
+/visualizations/
+/backup/
+/logs/
+/.pytest_cache/
